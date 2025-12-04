@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Jurnal Mood - MindU</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Jurnal Mood & Perkembangan</h1>
+        
+        <div class="chart-container">
+            <canvas id="moodChart"></canvas>
+        </div>
+
+        <h2>Riwayat Mood (14 Hari Terakhir)</h2>
+        <ul>
+        {% for date, mood in history %}
+            <li>{{ date }}: {{ mood_labels[mood] }}</li>
+        {% endfor %}
+        </ul>
+
+        <a href="/" class="btn-link">← Kembali ke Beranda</a>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('moodChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: {{ dates | tojson }},
+                datasets: [{
+                    label: 'Mood (1–5)',
+                    data: {{ mood_data | tojson }},
+                    borderColor: '#6a5acd',
+                    backgroundColor: 'rgba(106, 90, 205, 0.1)',
+                    tension: 0.3,
+                    fill: true
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        min: 1,
+                        max: 5,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+    <a href="/export_pdf" class="btn-link" style="display:inline-block; margin-top:10px;">📄 Export ke PDF</a>
+</body>
+</html>

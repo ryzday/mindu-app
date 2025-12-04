@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindU - Pelacak Mood</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ MindU</h1>
+        <p class="affirmation">"{{ affirmation }}"</p>
+
+        <h2>Bagaimana perasaanmu hari ini?</h2>
+        <div class="mood-selector">
+            <button class="mood-btn" data-mood="1">😢 Sedih</button>
+            <button class="mood-btn" data-mood="2">😰 Cemas</button>
+            <button class="mood-btn" data-mood="3">😐 Netral</button>
+            <button class="mood-btn" data-mood="4">🙂 Senang</button>
+            <button class="mood-btn" data-mood="5">🤩 Semangat</button>
+        </div>
+
+        <textarea id="note" placeholder="Tulis catatan singkat (opsional)..."></textarea>
+        <button id="save-btn">Simpan Mood Hari Ini</button>
+
+        <a href="/journal" class="btn-link">Lihat Jurnal & Grafik</a>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
+<a href="/chat" class="btn-link">💬 Bicara dengan Umi (AI Companion)</a>

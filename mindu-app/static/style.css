@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa, #e0e7ff);
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #4b3f72;
+}
+
+.affirmation {
+    font-style: italic;
+    text-align: center;
+    margin: 20px 0;
+    color: #6a5acd;
+    font-size: 1.2em;
+}
+
+.mood-selector {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.mood-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    background: #e0e0ff;
+    color: #4b3f72;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.mood-btn:hover {
+    background: #c2b6ff;
+    transform: scale(1.05);
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    height: 80px;
+}
+
+#save-btn {
+    width: 100%;
+    padding: 12px;
+    background: #6a5acd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#save-btn:hover {
+    background: #5a4ac0;
+}
+
+.btn-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #6a5acd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+.chart-container {
+    height: 300px;
+    margin: 30px 0;
+}
